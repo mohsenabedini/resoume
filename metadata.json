@@ -1,0 +1,6 @@
+{
+  "name": "رزومه‌ساز حرفه‌ای",
+  "description": "فرم دریافت اطلاعات و عکس پرسنلی به همراه خروجی رزومه حرفه‌ای آماده چاپ و دانلود HTML",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
